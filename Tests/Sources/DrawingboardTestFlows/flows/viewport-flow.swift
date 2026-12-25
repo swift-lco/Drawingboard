@@ -2,7 +2,7 @@ import DrawingboardCore
 import DrawingboardRendering
 import TestFlows
 
-let viewportFlow = TestFlow(
+let viewportFlow = Test(
     "viewport.transform",
     title: "Viewport transform"
 ) {

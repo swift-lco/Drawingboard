@@ -3,7 +3,7 @@ import DrawingboardNetworkTransport
 import DrawingboardProtocol
 import TestFlows
 
-let networkTransportFlow = TestFlow(
+let networkTransportFlow = Test(
     "transport.network",
     title: "Network transport"
 ) {

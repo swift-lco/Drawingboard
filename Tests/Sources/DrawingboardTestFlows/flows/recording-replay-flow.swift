@@ -4,7 +4,7 @@ import DrawingboardRendering
 import Foundation
 import TestFlows
 
-let recordingReplayFlow = TestFlow(
+let recordingReplayFlow = Test(
     "recording.replay",
     title: "Recording replay"
 ) {

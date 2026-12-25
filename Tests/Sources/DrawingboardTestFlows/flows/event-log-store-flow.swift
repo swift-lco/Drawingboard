@@ -3,7 +3,7 @@ import DrawingboardProtocol
 import Foundation
 import TestFlows
 
-let eventLogStoreFlow = TestFlow(
+let eventLogStoreFlow = Test(
     "event-log.store",
     title: "Event log store"
 ) {

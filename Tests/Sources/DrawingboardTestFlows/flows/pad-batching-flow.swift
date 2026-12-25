@@ -8,7 +8,7 @@ enum PadBatchingFlowError: Error {
     case missingMessage
 }
 
-let padBatchingFlow = TestFlow(
+let padBatchingFlow = Test(
     "pad.batching",
     title: "Pad stroke batching",
     operation: {

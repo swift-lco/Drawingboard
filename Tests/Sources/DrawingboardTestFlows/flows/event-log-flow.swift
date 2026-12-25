@@ -2,7 +2,7 @@ import DrawingboardCore
 import DrawingboardProtocol
 import TestFlows
 
-let eventLogFlow = TestFlow(
+let eventLogFlow = Test(
     "event-log.replay",
     title: "Event log replay"
 ) {

@@ -3,7 +3,7 @@ import DrawingboardProtocol
 import Foundation
 import TestFlows
 
-let eventLogIncrementalStoreFlow = TestFlow(
+let eventLogIncrementalStoreFlow = Test(
     "event-log.incremental-store",
     title: "Event log incremental store"
 ) {

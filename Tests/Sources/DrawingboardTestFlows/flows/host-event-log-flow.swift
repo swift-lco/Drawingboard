@@ -3,7 +3,7 @@ import DrawingboardHostRuntime
 import DrawingboardProtocol
 import TestFlows
 
-let hostEventLogFlow = TestFlow(
+let hostEventLogFlow = Test(
     "host.event-log",
     title: "Host event log"
 ) {

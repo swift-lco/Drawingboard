@@ -9,7 +9,7 @@ enum LoopbackTransportFlowError: Error {
     case missingMessage
 }
 
-let loopbackTransportFlow = TestFlow(
+let loopbackTransportFlow = Test(
     "transport.loopback",
     title: "Loopback transport"
 ) {

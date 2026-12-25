@@ -3,7 +3,7 @@ import DrawingboardHostRuntime
 import DrawingboardPadRuntime
 import TestFlows
 
-let runtimeFlow = TestFlow(
+let runtimeFlow = Test(
     "runtime.host-pad",
     title: "Host and pad runtime"
 ) {

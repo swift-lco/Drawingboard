@@ -2,7 +2,7 @@ import DrawingboardCore
 import DrawingboardRendering
 import TestFlows
 
-let renderCommandFlow = TestFlow(
+let renderCommandFlow = Test(
     "render.commands",
     title: "Render commands"
 ) {

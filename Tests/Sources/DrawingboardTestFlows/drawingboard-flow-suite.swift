@@ -1,9 +1,7 @@
 import TestFlows
 
-enum DrawingboardFlowSuite: TestFlowRegistry {
-    static let title = "Drawingboard"
-
-    static let flows: [TestFlow] = [
+enum DrawingboardFlowSuite {
+    static let suite = TestSuite("drawingboard", title: "Drawingboard", tests: [
         documentFlow,
         messageCodecFlow,
         runtimeFlow,
@@ -21,5 +19,5 @@ enum DrawingboardFlowSuite: TestFlowRegistry {
         recordingReplayFlow,
         eventLogIncrementalStoreFlow,
         eventLogTimingFlow,
-    ]
+    ])
 }

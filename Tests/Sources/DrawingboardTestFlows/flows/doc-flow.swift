@@ -1,7 +1,7 @@
 import DrawingboardCore
 import TestFlows
 
-let documentFlow = TestFlow(
+let documentFlow = Test(
     "document.reducer",
     title: "Document reducer"
 ) {

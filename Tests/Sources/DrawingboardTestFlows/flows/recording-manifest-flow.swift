@@ -3,7 +3,7 @@ import DrawingboardProtocol
 import Foundation
 import TestFlows
 
-let recordingManifestFlow = TestFlow(
+let recordingManifestFlow = Test(
     "recording.manifest",
     title: "Recording manifest"
 ) {

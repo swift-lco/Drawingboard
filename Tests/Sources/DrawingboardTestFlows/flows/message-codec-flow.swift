@@ -2,7 +2,7 @@ import DrawingboardCore
 import DrawingboardProtocol
 import TestFlows
 
-let messageCodecFlow = TestFlow(
+let messageCodecFlow = Test(
     "message.codec",
     title: "Message codec"
 ) {

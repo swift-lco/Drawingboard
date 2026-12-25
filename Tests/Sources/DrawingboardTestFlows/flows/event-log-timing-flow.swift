@@ -1,7 +1,7 @@
 import DrawingboardCore
 import TestFlows
 
-let eventLogTimingFlow = TestFlow(
+let eventLogTimingFlow = Test(
     "event-log.timing",
     title: "Event log timing"
 ) {

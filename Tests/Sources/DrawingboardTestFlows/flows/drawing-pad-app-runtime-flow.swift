@@ -19,7 +19,7 @@ private actor DrawingPadAppRuntimeMessageCollector {
     }
 }
 
-let padAppRuntimeFlow = TestFlow(
+let padAppRuntimeFlow = Test(
     "pad.app-runtime",
     title: "Pad app runtime"
 ) {

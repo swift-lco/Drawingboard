@@ -3,7 +3,7 @@ import DrawingboardNetworkTransport
 import DrawingboardPadNetworkRuntime
 import TestFlows
 
-let padNetworkSessionFlow = TestFlow(
+let padNetworkSessionFlow = Test(
     "pad.network-session",
     title: "Pad network session"
 ) {
